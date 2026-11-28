@@ -33,24 +33,24 @@ function refreshFizzBuzz() {
     for (let i = min; i <= max; i++) {
 
         let box = document.createElement("div");
+        box.id = "myid" + i;
 
         if (i % 15 === 0) {
-    box.textContent = i + " FizzBuzz";
-    box.classList.add("fizzbuzz");
+            box.innerText = i + " FizzBuzz";
+            box.classList.add("fizzbuzz");
 }
-else if (i % 3 === 0) {
-    box.textContent = i + " Fizz";
-    box.classList.add("fizz");
+        else if (i % 3 === 0) {
+            box.innerText = i + " Fizz";
+            box.classList.add("fizz");
 }
-else if (i % 5 === 0) {
-    box.textContent = i + " Buzz";
-    box.classList.add("buzz");
+        else if (i % 5 === 0) {
+            box.innerText = i + " Buzz";
+            box.classList.add("buzz");
 }
-else {
-    box.textContent = i;
-    box.classList.add("number");
+        else {
+            box.innerText = i;
+            box.classList.add("number");
 }
-
         container.appendChild(box);
     }
 }
