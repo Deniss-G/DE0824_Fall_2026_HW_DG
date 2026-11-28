@@ -1,52 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
 
 body {
-    margin: 20px;
+    background-color: lightblue ;
+    color: white;
     font-family: Arial, sans-serif;
     min-height: 100vh;
     
 }
 
 input {
+    background-color: rgb(253, 215, 120);
+    color: white;
+    border: 1px solid black;
     padding: 10px;
-    border: 1px solid grey;
+    margin: 10px;
+    border-color: green;
+    box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
+    border-width: 3px;
     border-radius: 5px;
 }
 
 button {
-    padding: 10px 20px;
+    background-color: orange;
+    color: white;
+    border-color: green;
+    box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
+    border: 1px solid black;
+    border-width: 3px;
+    padding: 10px;
+    margin: 10px;
     cursor: pointer;
 }
 
 label {
-    text-align: center;
+    background-color: orange;
+    color: white;
     border: 1px solid black;
-}
-
-.container {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 10px;
+    border-color: green;
+    box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
+    border-width: 3px;
+    padding: 10px;
+    margin: 10px;
+    text-align: center;
 }
 
 #container {
     display: grid;
-    grid-template-columns: repeat(7, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
     gap: 10px;
     width: 100%;
 }
 
 #container div {
+    
     border: 1px solid black;
-    padding: 20px;
+    padding: 10px;
+    border-color: green;
+    box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
+    border-width: 3px;
     text-align: center;
 }
 
 #controls {
+    width: 100%;
     display: grid;
-    grid-template-columns: repeat(6, auto);
-    justify-content: center;
-    align-items: center;
+    grid-template-columns: repeat(6, 1fr);
     gap: 10px;
-    margin-bottom: 20px;
+    border-width: 3px;
+    text-align: center;
+    align-items: center;
 }
 
+#buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 10px;
+}
+
+#buttons button {
+    border: 1px solid black;
+    padding: 20px;
+    border-color: green;
+    box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
+    border-width: 3px;
+    flex: 1;
+}
+
+.number {
+    background-color: orange;
+    border: 2px solid crimson;
+    border-radius: 15px;
+}
+
+.fizz {
+    background: blue;
+    border: 2px solid darkblue;
+    box-shadow: 0 4px 8px rgba(0,0,255,0.2);
+    border-radius: 15px;
+}
+
+.buzz {
+    background: yellow;
+    border: 2px dashed orange;
+    box-shadow: 0 4px 8px rgba(0,128,0,0.2);
+    border-radius: 15px;
+}
+
+.fizzbuzz {
+    background: purple;
+    border: 3px solid plum;
+    box-shadow: 0 5px 12px rgba(128,0,128,0.3);
+    border-radius: 15px;
+}
+
+
+/* Tablets */
+@media (max-width: 1024px) {
+    #container {
+        grid-template-columns: repeat(5, 1fr);
+    }
+}
+
+/* Small tablets */
+@media (max-width: 768px) {
+    #container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    #controls {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    #container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    #buttons {
+        flex-direction: column;
+    }
+}
