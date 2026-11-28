@@ -8,11 +8,6 @@ function refreshFizzBuzz() {
 
     let container = document.getElementById("container");
 
-    if (maxInput.value === "") {
-        alert("Please specify MAX!");
-        return;
-    }
-
     if (!Number.isSafeInteger(min) || !Number.isSafeInteger(max)) {
         alert("Please use whole numbers!");
         return;
@@ -23,8 +18,13 @@ function refreshFizzBuzz() {
         return;
     }
 
-    if (max - min + 1 > 100) {
+    if (max > 100) {
         alert("MAX cannot exceed 100!");
+        return;
+    }
+
+    if (min < 0 || max < 0) {
+        alert("Please use positive values!");
         return;
     }
 
