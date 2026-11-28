@@ -8,9 +8,15 @@ body {
     font-weight: bold;
     color: white;
     -webkit-text-stroke: 1px crimson;
+    font-size: 24px;
+    font-weight: bold;
     font-family: Arial, sans-serif;
     min-height: 100vh;
-    
+    text-align: center;
+    text-shadow: 0 0 5px rgb(255, 0, 179),
+            0 0 10px rgb(255, 0, 179),
+            0 0 20px rgb(255, 0, 179),
+            0 0 30px rgb(255, 0, 179);
 }
 
 input {
@@ -23,6 +29,13 @@ input {
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
     border-width: 3px;
     border-radius: 5px;
+    text-align: center;
+    text-shadow: 0 0 5px rgb(255, 0, 179),
+            0 0 10px rgb(255, 0, 179),
+            0 0 20px rgb(255, 0, 179),
+            0 0 30px rgb(255, 0, 179);
+    font-size: 24px;
+    font-weight: bold;
 }
 
 button {
@@ -35,6 +48,13 @@ button {
     padding: 10px;
     margin: 10px;
     cursor: pointer;
+    text-align: center;
+    text-shadow: 0 0 5px rgb(255, 0, 179),
+            0 0 10px rgb(255, 0, 179),
+            0 0 20px rgb(255, 0, 179),
+            0 0 30px rgb(255, 0, 179);
+    font-size: 24px;
+    font-weight: bold;
 }
 
 label {
@@ -47,6 +67,12 @@ label {
     padding: 10px;
     margin: 10px;
     text-align: center;
+    text-shadow: 0 0 5px rgb(255, 0, 179),
+            0 0 10px rgb(255, 0, 179),
+            0 0 20px rgb(255, 0, 179),
+            0 0 30px rgb(255, 0, 179);
+    font-size: 24px;
+    font-weight: bold;
 }
 
 #container {
@@ -57,13 +83,16 @@ label {
 }
 
 #container div {
-    
     border: 1px solid black;
     padding: 10px;
     border-color: green;
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
     border-width: 3px;
     text-align: center;
+    text-shadow: 0 0 5px rgb(255, 0, 179),
+            0 0 10px rgb(255, 0, 179),
+            0 0 20px rgb(255, 0, 179),
+            0 0 30px rgb(255, 0, 179);
 }
 
 #controls {
