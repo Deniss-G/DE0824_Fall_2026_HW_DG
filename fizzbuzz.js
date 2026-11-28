@@ -17,8 +17,8 @@ function refreshFizzBuzz() {
     let minInput = document.getElementById("min-number");
     let maxInput = document.getElementById("max-number");
 
-    let min = Number(minInput.value || 1);
-    let max = Number(maxInput.value || 101);
+    let min = Number(minInput.value);
+    let max = Number(maxInput.value);
 
     let container = document.getElementById("container");
 
@@ -49,7 +49,7 @@ function refreshFizzBuzz() {
 
     container.innerHTML = "";
 
-    for (let i = min; i <= max; i++) {
+    for (let i = Math.max(1, min); i <= max; i++) {
 
         let box = document.createElement("div");
         box.id = "myid" + i;
@@ -72,20 +72,18 @@ function refreshFizzBuzz() {
 }
         container.appendChild(box);
     }
+    
 }
 
 function resetFizzBuzz() {
 
-    document.getElementById("min-number").value = 1;
-    document.getElementById("max-number").value = 100;
+    document.getElementById("min-number").value = 0;
+    document.getElementById("max-number").value = 0;
 
-    document.getElementById("min-display").innerText = 1;
-    document.getElementById("max-display").innerText = 100;
+    document.getElementById("min-display").innerText = 0;
+    document.getElementById("max-display").innerText = 0;
 
-    document.getElementById("fizz-value").value = 3;
-    document.getElementById("buzz-value").value = 5;
-
-    refreshFizzBuzz();
+    document.getElementById("container").innerHTML = "";
 }
 
 function filterFizzBuzz(type) {
