@@ -1,3 +1,11 @@
+
+body {
+    margin: 20px;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    
+}
+
 input {
     padding: 10px;
     border: 1px solid grey;
@@ -9,8 +17,36 @@ button {
     cursor: pointer;
 }
 
+label {
+    text-align: center;
+    border: 1px solid black;
+}
+
 .container {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
     gap: 10px;
 }
+
+#container {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 10px;
+    width: 100%;
+}
+
+#container div {
+    border: 1px solid black;
+    padding: 20px;
+    text-align: center;
+}
+
+#controls {
+    display: grid;
+    grid-template-columns: repeat(6, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
