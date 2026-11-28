@@ -5,7 +5,9 @@
 
 body {
     background-color: lightblue ;
+    font-weight: bold;
     color: white;
+    -webkit-text-stroke: 1px crimson;
     font-family: Arial, sans-serif;
     min-height: 100vh;
     
@@ -82,7 +84,7 @@ label {
 }
 
 #buttons button {
-    border: 1px solid black;
+    background-color: salmon;
     padding: 20px;
     border-color: green;
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);

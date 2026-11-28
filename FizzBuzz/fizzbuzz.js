@@ -35,21 +35,21 @@ function refreshFizzBuzz() {
         let box = document.createElement("div");
 
         if (i % 15 === 0) {
-            box.textContent = "FizzBuzz";
-            box.classList.add("fizzbuzz");
-        }
-        else if (i % 3 === 0) {
-            box.textContent = "Fizz";
-            box.classList.add("fizz");
-        }
-        else if (i % 5 === 0) {
-            box.textContent = "Buzz";
-            box.classList.add("buzz");
-        }
-        else {
-            box.textContent = i;
-            box.classList.add("number");
-        }
+    box.textContent = i + " FizzBuzz";
+    box.classList.add("fizzbuzz");
+}
+else if (i % 3 === 0) {
+    box.textContent = i + " Fizz";
+    box.classList.add("fizz");
+}
+else if (i % 5 === 0) {
+    box.textContent = i + " Buzz";
+    box.classList.add("buzz");
+}
+else {
+    box.textContent = i;
+    box.classList.add("number");
+}
 
         container.appendChild(box);
     }
