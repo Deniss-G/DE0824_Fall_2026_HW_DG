@@ -32,8 +32,14 @@ function refreshFizzBuzz() {
         return;
     }
 
+    //if (min > max) {
+    //    container.innerHTML = "";
+    //    alert("MIN cannot be greater than MAX!");
+    //    return;
+    //}
+
     if (min > max) {
-        alert("MIN cannot be greater than MAX!");
+        container.innerHTML = "";
         return;
     }
 
@@ -43,7 +49,7 @@ function refreshFizzBuzz() {
     }
 
     if (min < 0 || max < 0) {
-        alert("Please use positive values!");
+        alert("Please don't use negative values!");
         return;
     }
 

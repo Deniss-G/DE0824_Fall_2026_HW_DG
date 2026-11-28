@@ -16,6 +16,7 @@ body {
             0 0 10px rgb(255, 0, 179),
             0 0 20px rgb(255, 0, 179),
             0 0 30px rgb(255, 0, 179);
+    margin: 0;
 }
 
 main {
@@ -30,18 +31,11 @@ input, button, label {
     margin: 0;
 }
 
-input[type="range"] {
-    width: 100%;
-    accent-color: orange;
-    cursor: pointer;
-}
-
 input {
     background-color: rgb(253, 215, 120);
     color: white;
     border: 1px solid black;
     padding: 10px;
-    margin: 10px;
     border-color: green;
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
     border-width: 3px;
@@ -55,15 +49,23 @@ input {
     font-weight: bold;
 }
 
+input[type="range"] {
+    width: 100%;
+    accent-color: orange;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    border: none;
+    box-shadow: none;
+}
+
 button {
     background-color: orange;
     color: white;
     border-color: green;
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
-    border: 1px solid black;
     border-width: 3px;
     padding: 10px;
-    margin: 10px;
     cursor: pointer;
     text-align: center;
     text-shadow: 0 0 5px rgb(255, 0, 179),
@@ -82,7 +84,6 @@ label {
     box-shadow: 2px 3px 6px rgba(7, 251, 39, 0.2);
     border-width: 3px;
     padding: 10px;
-    margin: 10px;
     text-align: center;
     text-shadow: 0 0 5px rgb(255, 0, 179),
             0 0 10px rgb(255, 0, 179),
