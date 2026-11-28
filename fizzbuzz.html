@@ -10,11 +10,27 @@
 <body>
 <main>
     <div id="controls">
-        <label for="min-number">MIN number:</label>
-        <input type="number" id="min-number" oninput="refreshFizzBuzz()">
+        <!-- <label for="min-number">MIN number:</label> 
+        <input type="number" id="min-number" oninput="refreshFizzBuzz()"> -->
 
-        <label for="max-number">MAX number:</label>
-        <input type="number" id="max-number" oninput="refreshFizzBuzz()">
+        <label for="min-number">
+           MIN number: <span id="min-display">1</span>
+        </label>
+
+        <input type="range" id="min-number"
+         min="0" max="100" value="0" step="1"
+         oninput="updateMinSlider()">
+
+        <!-- <label for="max-number">MAX number:</label>
+        <input type="number" id="max-number" oninput="refreshFizzBuzz()"> -->
+
+        <label for="max-number">
+           MAX number: <span id="max-display">100</span>
+        </label>
+
+        <input type="range" id="max-number"
+            min="0" max="100" value="0" step="1"
+            oninput="updateMaxSlider()">
 
         <button onclick="resetFizzBuzz()">Reset</button>
         <button onclick="refreshFizzBuzz()">Refresh</button>

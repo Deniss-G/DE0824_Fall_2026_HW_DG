@@ -1,3 +1,17 @@
+function updateMinSlider() {
+    document.getElementById("min-display").innerText =
+        document.getElementById("min-number").value;
+
+    refreshFizzBuzz();
+}
+
+function updateMaxSlider() {
+    document.getElementById("max-display").innerText =
+        document.getElementById("max-number").value;
+
+    refreshFizzBuzz();
+}
+
 function refreshFizzBuzz() {
 
     let minInput = document.getElementById("min-number");
@@ -7,6 +21,11 @@ function refreshFizzBuzz() {
     let max = Number(maxInput.value || 101);
 
     let container = document.getElementById("container");
+
+    if (max === 0) {
+        container.innerHTML = "";
+        return;
+    }
 
     if (!Number.isSafeInteger(min) || !Number.isSafeInteger(max)) {
         alert("Please use whole numbers!");
@@ -57,10 +76,16 @@ function refreshFizzBuzz() {
 
 function resetFizzBuzz() {
 
-    document.getElementById("min-number").value = "";
-    document.getElementById("max-number").value = "";
-    document.getElementById("container").innerHTML = "";
+    document.getElementById("min-number").value = 1;
+    document.getElementById("max-number").value = 100;
 
+    document.getElementById("min-display").innerText = 1;
+    document.getElementById("max-display").innerText = 100;
+
+    document.getElementById("fizz-value").value = 3;
+    document.getElementById("buzz-value").value = 5;
+
+    refreshFizzBuzz();
 }
 
 function filterFizzBuzz(type) {
